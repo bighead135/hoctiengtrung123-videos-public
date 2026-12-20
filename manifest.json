@@ -90,6 +90,24 @@
     "tiktok_date": null
   },
   {
+    "grammar_id": "g_phtphnh不_lc1fva",
+    "level": "hsk1",
+    "order": 11,
+    "title": "Phó từ phủ định 不",
+    "file": "videos/hsk1/hsk1_11_g_phtphnh不_lc1fva.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_phtphnh没_lc1lwq",
+    "level": "hsk1",
+    "order": 12,
+    "title": "Phó từ phủ định 没",
+    "file": "videos/hsk1/hsk1_12_g_phtphnh没_lc1lwq.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
     "grammar_id": "g_phtmc很_5utc25",
     "level": "hsk1",
     "order": 13,
@@ -117,6 +135,24 @@
     "tiktok_date": null
   },
   {
+    "grammar_id": "g_ngtnngnguyn会_j7qqxn",
+    "level": "hsk1",
+    "order": 16,
+    "title": "Động từ năng nguyện 会",
+    "file": "videos/hsk1/hsk1_16_g_ngtnngnguyn会_j7qqxn.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_ngtnngnguyn能_j7qh2w",
+    "level": "hsk1",
+    "order": 17,
+    "title": "Động từ năng nguyện 能",
+    "file": "videos/hsk1/hsk1_17_g_ngtnngnguyn能_j7qh2w.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
     "grammar_id": "g_giit在_ncponl",
     "level": "hsk1",
     "order": 18,
@@ -135,11 +171,56 @@
     "tiktok_date": null
   },
   {
+    "grammar_id": "g_trtktcu的_ilf55j",
+    "level": "hsk1",
+    "order": 20,
+    "title": "Trợ từ kết cấu 的",
+    "file": "videos/hsk1/hsk1_20_g_trtktcu的_ilf55j.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_trtngkh吗_jlcdld",
+    "level": "hsk1",
+    "order": 21,
+    "title": "Trợ từ ngữ khí 吗",
+    "file": "videos/hsk1/hsk1_21_g_trtngkh吗_jlcdld.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_trtngkh呢_jlcdja",
+    "level": "hsk1",
+    "order": 22,
+    "title": "Trợ từ ngữ khí 呢",
+    "file": "videos/hsk1/hsk1_22_g_trtngkh呢_jlcdja.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
     "grammar_id": "g_trtngkh吧_jlcdkx",
     "level": "hsk1",
     "order": 23,
     "title": "Trợ từ ngữ khí 吧",
     "file": "videos/hsk1/hsk1_23_g_trtngkh吧_jlcdkx.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_cuch是_5dmbv5",
+    "level": "hsk1",
+    "order": 24,
+    "title": "Câu chữ 是",
+    "file": "videos/hsk1/hsk1_24_g_cuch是_5dmbv5.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_cucch有_ijhxbh",
+    "level": "hsk1",
+    "order": 25,
+    "title": "Câu có chữ 有",
+    "file": "videos/hsk1/hsk1_25_g_cucch有_ijhxbh.mp4",
     "facebook_date": null,
     "tiktok_date": null
   },
@@ -270,6 +351,15 @@
     "tiktok_date": null
   },
   {
+    "grammar_id": "g_trt了thayi_t8butc",
+    "level": "hsk1",
+    "order": 40,
+    "title": "Trợ từ \"了\" (Thay đổi)",
+    "file": "videos/hsk1/hsk1_40_g_trt了thayi_t8butc.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
     "grammar_id": "g_itnghivn怎么样_vyrv4x",
     "level": "hsk1",
     "order": 41,
@@ -374,6 +464,15 @@
     "order": 52,
     "title": "Cách nói số thứ tự",
     "file": "videos/hsk1/hsk1_52_g_cchnistht_27zdin.mp4",
+    "facebook_date": null,
+    "tiktok_date": null
+  },
+  {
+    "grammar_id": "g_hsk30_01",
+    "level": "hsk1",
+    "order": 53,
+    "title": "Động từ năng nguyện \"可以\" (Có thể, được phép)",
+    "file": "videos/hsk1/hsk1_53_g_hsk30_01.mp4",
     "facebook_date": null,
     "tiktok_date": null
   },
