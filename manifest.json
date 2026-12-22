@@ -6,7 +6,8 @@
     "title": "Đại từ nhân xưng",
     "file": "videos/hsk1/hsk1_01_g_itnhnxng_e760wa.mp4",
     "facebook_date": "2026-12-21",
-    "tiktok_date": "2026-12-22"
+    "tiktok_date": "2026-12-22",
+    "cover": "covers/hsk1/hsk1_01_g_itnhnxng_e760wa.jpg"
   },
   {
     "grammar_id": "g_itchnh_pq9381",
@@ -15,7 +16,8 @@
     "title": "Đại từ chỉ định",
     "file": "videos/hsk1/hsk1_02_g_itchnh_pq9381.mp4",
     "facebook_date": null,
-    "tiktok_date": "2026-12-21"
+    "tiktok_date": "2026-12-21",
+    "cover": "covers/hsk1/hsk1_02_g_itchnh_pq9381.jpg"
   },
   {
     "grammar_id": "g_itnghivn谁_99ihh7",
@@ -24,7 +26,8 @@
     "title": "Đại từ nghi vấn 谁",
     "file": "videos/hsk1/hsk1_03_g_itnghivn谁_99ihh7.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_03_g_itnghivn谁_99ihh7.jpg"
   },
   {
     "grammar_id": "g_itnghivn什么_326ua6",
@@ -33,7 +36,8 @@
     "title": "Đại từ nghi vấn 什么",
     "file": "videos/hsk1/hsk1_04_g_itnghivn什么_326ua6.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_04_g_itnghivn什么_326ua6.jpg"
   },
   {
     "grammar_id": "g_itnghivn哪哪里_tnz5f1",
@@ -42,7 +46,8 @@
     "title": "Đại từ nghi vấn 哪/哪里",
     "file": "videos/hsk1/hsk1_05_g_itnghivn哪哪里_tnz5f1.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_05_g_itnghivn哪哪里_tnz5f1.jpg"
   },
   {
     "grammar_id": "g_itnghivn几_99i5zu",
@@ -51,7 +56,8 @@
     "title": "Đại từ nghi vấn 几",
     "file": "videos/hsk1/hsk1_06_g_itnghivn几_99i5zu.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_06_g_itnghivn几_99i5zu.jpg"
   },
   {
     "grammar_id": "g_itnghivn怎么_329s8w",
@@ -60,7 +66,8 @@
     "title": "Đại từ nghi vấn 怎么",
     "file": "videos/hsk1/hsk1_07_g_itnghivn怎么_329s8w.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_07_g_itnghivn怎么_329s8w.jpg"
   },
   {
     "grammar_id": "g_st1100_vllfxx",
@@ -69,7 +76,8 @@
     "title": "Số từ (1-100)",
     "file": "videos/hsk1/hsk1_08_g_st1100_vllfxx.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_08_g_st1100_vllfxx.jpg"
   },
   {
     "grammar_id": "g_lngt个_ovrl07",
@@ -78,7 +86,8 @@
     "title": "Lượng từ 个",
     "file": "videos/hsk1/hsk1_09_g_lngt个_ovrl07.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_09_g_lngt个_ovrl07.jpg"
   },
   {
     "grammar_id": "g_lngt本_ovrg2d",
@@ -87,7 +96,8 @@
     "title": "Lượng từ 本",
     "file": "videos/hsk1/hsk1_10_g_lngt本_ovrg2d.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_10_g_lngt本_ovrg2d.jpg"
   },
   {
     "grammar_id": "g_phtphnh不_lc1fva",
@@ -96,7 +106,8 @@
     "title": "Phó từ phủ định 不",
     "file": "videos/hsk1/hsk1_11_g_phtphnh不_lc1fva.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_11_g_phtphnh不_lc1fva.jpg"
   },
   {
     "grammar_id": "g_phtphnh没_lc1lwq",
@@ -105,7 +116,8 @@
     "title": "Phó từ phủ định 没",
     "file": "videos/hsk1/hsk1_12_g_phtphnh没_lc1lwq.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_12_g_phtphnh没_lc1lwq.jpg"
   },
   {
     "grammar_id": "g_phtmc很_5utc25",
@@ -114,7 +126,8 @@
     "title": "Phó từ mức độ 很",
     "file": "videos/hsk1/hsk1_13_g_phtmc很_5utc25.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_13_g_phtmc很_5utc25.jpg"
   },
   {
     "grammar_id": "g_phtphmvi都_h43iuw",
@@ -123,7 +136,8 @@
     "title": "Phó từ phạm vi 都",
     "file": "videos/hsk1/hsk1_14_g_phtphmvi都_h43iuw.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_14_g_phtphmvi都_h43iuw.jpg"
   },
   {
     "grammar_id": "g_ngtnngnguyn想_j7qneq",
@@ -132,7 +146,8 @@
     "title": "Động từ năng nguyện 想",
     "file": "videos/hsk1/hsk1_15_g_ngtnngnguyn想_j7qneq.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_15_g_ngtnngnguyn想_j7qneq.jpg"
   },
   {
     "grammar_id": "g_ngtnngnguyn会_j7qqxn",
@@ -141,7 +156,8 @@
     "title": "Động từ năng nguyện 会",
     "file": "videos/hsk1/hsk1_16_g_ngtnngnguyn会_j7qqxn.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_16_g_ngtnngnguyn会_j7qqxn.jpg"
   },
   {
     "grammar_id": "g_ngtnngnguyn能_j7qh2w",
@@ -150,7 +166,8 @@
     "title": "Động từ năng nguyện 能",
     "file": "videos/hsk1/hsk1_17_g_ngtnngnguyn能_j7qh2w.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_17_g_ngtnngnguyn能_j7qh2w.jpg"
   },
   {
     "grammar_id": "g_giit在_ncponl",
@@ -159,7 +176,8 @@
     "title": "Giới từ 在",
     "file": "videos/hsk1/hsk1_18_g_giit在_ncponl.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_18_g_giit在_ncponl.jpg"
   },
   {
     "grammar_id": "g_lint和_jwpbjy",
@@ -168,7 +186,8 @@
     "title": "Liên từ 和",
     "file": "videos/hsk1/hsk1_19_g_lint和_jwpbjy.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_19_g_lint和_jwpbjy.jpg"
   },
   {
     "grammar_id": "g_trtktcu的_ilf55j",
@@ -177,7 +196,8 @@
     "title": "Trợ từ kết cấu 的",
     "file": "videos/hsk1/hsk1_20_g_trtktcu的_ilf55j.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_20_g_trtktcu的_ilf55j.jpg"
   },
   {
     "grammar_id": "g_trtngkh吗_jlcdld",
@@ -186,7 +206,8 @@
     "title": "Trợ từ ngữ khí 吗",
     "file": "videos/hsk1/hsk1_21_g_trtngkh吗_jlcdld.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_21_g_trtngkh吗_jlcdld.jpg"
   },
   {
     "grammar_id": "g_trtngkh呢_jlcdja",
@@ -195,7 +216,8 @@
     "title": "Trợ từ ngữ khí 呢",
     "file": "videos/hsk1/hsk1_22_g_trtngkh呢_jlcdja.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_22_g_trtngkh呢_jlcdja.jpg"
   },
   {
     "grammar_id": "g_trtngkh吧_jlcdkx",
@@ -204,7 +226,8 @@
     "title": "Trợ từ ngữ khí 吧",
     "file": "videos/hsk1/hsk1_23_g_trtngkh吧_jlcdkx.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_23_g_trtngkh吧_jlcdkx.jpg"
   },
   {
     "grammar_id": "g_cuch是_5dmbv5",
@@ -213,7 +236,8 @@
     "title": "Câu chữ 是",
     "file": "videos/hsk1/hsk1_24_g_cuch是_5dmbv5.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_24_g_cuch是_5dmbv5.jpg"
   },
   {
     "grammar_id": "g_cucch有_ijhxbh",
@@ -222,7 +246,8 @@
     "title": "Câu có chữ 有",
     "file": "videos/hsk1/hsk1_25_g_cucch有_ijhxbh.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_25_g_cucch有_ijhxbh.jpg"
   },
   {
     "grammar_id": "g_cuvngtnht_dtlx8n",
@@ -231,7 +256,8 @@
     "title": "Câu vị ngữ tính từ",
     "file": "videos/hsk1/hsk1_26_g_cuvngtnht_dtlx8n.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_26_g_cuvngtnht_dtlx8n.jpg"
   },
   {
     "grammar_id": "g_cchnithigiangi_t88ylo",
@@ -240,7 +266,8 @@
     "title": "Cách nói thời gian (Giờ)",
     "file": "videos/hsk1/hsk1_27_g_cchnithigiangi_t88ylo.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_27_g_cchnithigiangi_t88ylo.jpg"
   },
   {
     "grammar_id": "g_cchningythng_pyl9bj",
@@ -249,7 +276,8 @@
     "title": "Cách nói ngày tháng",
     "file": "videos/hsk1/hsk1_28_g_cchningythng_pyl9bj.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_28_g_cchningythng_pyl9bj.jpg"
   },
   {
     "grammar_id": "g_cchnithbcth_5isvbk",
@@ -258,7 +286,8 @@
     "title": "Cách nói thứ bậc (Thứ)",
     "file": "videos/hsk1/hsk1_29_g_cchnithbcth_5isvbk.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_29_g_cchnithbcth_5isvbk.jpg"
   },
   {
     "grammar_id": "g_tchphngv_diu88e",
@@ -267,7 +296,8 @@
     "title": "Từ chỉ phương vị",
     "file": "videos/hsk1/hsk1_30_g_tchphngv_diu88e.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_30_g_tchphngv_diu88e.jpg"
   },
   {
     "grammar_id": "g_cuhidng多_h4eue8",
@@ -276,7 +306,8 @@
     "title": "Câu hỏi dùng \"多\"",
     "file": "videos/hsk1/hsk1_31_g_cuhidng多_h4eue8.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_31_g_cuhidng多_h4eue8.jpg"
   },
   {
     "grammar_id": "g_ngt去aim_d1tos3",
@@ -285,7 +316,8 @@
     "title": "Động từ \"去\" + Địa điểm",
     "file": "videos/hsk1/hsk1_32_g_ngt去aim_d1tos3.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_32_g_ngt去aim_d1tos3.jpg"
   },
   {
     "grammar_id": "g_ngt来aim_kyf5nh",
@@ -294,7 +326,8 @@
     "title": "Động từ \"来\" + Địa điểm",
     "file": "videos/hsk1/hsk1_33_g_ngt来aim_kyf5nh.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_33_g_ngt来aim_kyf5nh.jpg"
   },
   {
     "grammar_id": "g_cchdinttint_8vn3vk",
@@ -303,7 +336,8 @@
     "title": "Cách diễn đạt tiền tệ",
     "file": "videos/hsk1/hsk1_34_g_cchdinttint_8vn3vk.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_34_g_cchdinttint_8vn3vk.jpg"
   },
   {
     "grammar_id": "g_cunghivn正反_3khtrn",
@@ -312,7 +346,8 @@
     "title": "Câu nghi vấn \"正反\"",
     "file": "videos/hsk1/hsk1_35_g_cunghivn正反_3khtrn.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_35_g_cunghivn正反_3khtrn.jpg"
   },
   {
     "grammar_id": "g_pht也_iv9k01",
@@ -321,7 +356,8 @@
     "title": "Phó từ \"也\"",
     "file": "videos/hsk1/hsk1_36_g_pht也_iv9k01.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_36_g_pht也_iv9k01.jpg"
   },
   {
     "grammar_id": "g_phtthigian现在_9c4sfx",
@@ -330,7 +366,8 @@
     "title": "Phó từ thời gian \"现在\"",
     "file": "videos/hsk1/hsk1_37_g_phtthigian现在_9c4sfx.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_37_g_phtthigian现在_9c4sfx.jpg"
   },
   {
     "grammar_id": "g_cuchaitnng_2o67r4",
@@ -339,7 +376,8 @@
     "title": "Câu có hai tân ngữ",
     "file": "videos/hsk1/hsk1_38_g_cuchaitnng_2o67r4.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_38_g_cuchaitnng_2o67r4.jpg"
   },
   {
     "grammar_id": "g_culinng_3uv1ue",
@@ -348,7 +386,8 @@
     "title": "Câu liên động",
     "file": "videos/hsk1/hsk1_39_g_culinng_3uv1ue.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_39_g_culinng_3uv1ue.jpg"
   },
   {
     "grammar_id": "g_trt了thayi_t8butc",
@@ -357,7 +396,8 @@
     "title": "Trợ từ \"了\" (Thay đổi)",
     "file": "videos/hsk1/hsk1_40_g_trt了thayi_t8butc.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_40_g_trt了thayi_t8butc.jpg"
   },
   {
     "grammar_id": "g_itnghivn怎么样_vyrv4x",
@@ -366,7 +406,8 @@
     "title": "Đại từ nghi vấn \"怎么样\"",
     "file": "videos/hsk1/hsk1_41_g_itnghivn怎么样_vyrv4x.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_41_g_itnghivn怎么样_vyrv4x.jpg"
   },
   {
     "grammar_id": "g_cutrc太了_um1sa2",
@@ -375,7 +416,8 @@
     "title": "Cấu trúc \"太...了\"",
     "file": "videos/hsk1/hsk1_42_g_cutrc太了_um1sa2.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_42_g_cutrc太了_um1sa2.jpg"
   },
   {
     "grammar_id": "g_cuvngdanht_uttc3v",
@@ -384,7 +426,8 @@
     "title": "Câu vị ngữ danh từ",
     "file": "videos/hsk1/hsk1_43_g_cuvngdanht_uttc3v.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_43_g_cuvngdanht_uttc3v.jpg"
   },
   {
     "grammar_id": "g_phnhca有_5lb5ct",
@@ -393,7 +436,8 @@
     "title": "Phủ định của \"有\"",
     "file": "videos/hsk1/hsk1_44_g_phnhca有_5lb5ct.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_44_g_phnhca有_5lb5ct.jpg"
   },
   {
     "grammar_id": "g_cchninm_4d0l41",
@@ -402,7 +446,8 @@
     "title": "Cách nói năm",
     "file": "videos/hsk1/hsk1_45_g_cchninm_4d0l41.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_45_g_cchninm_4d0l41.jpg"
   },
   {
     "grammar_id": "g_cutrc请_d5qhor",
@@ -411,7 +456,8 @@
     "title": "Cấu trúc \"请...\"",
     "file": "videos/hsk1/hsk1_46_g_cutrc请_d5qhor.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_46_g_cutrc请_d5qhor.jpg"
   },
   {
     "grammar_id": "g_phtchmc非常_fqc1wb",
@@ -420,7 +466,8 @@
     "title": "Phó từ chỉ mức độ \"非常\"",
     "file": "videos/hsk1/hsk1_47_g_phtchmc非常_fqc1wb.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_47_g_phtchmc非常_fqc1wb.jpg"
   },
   {
     "grammar_id": "g_phtthigian正在_9ax0q8",
@@ -429,7 +476,8 @@
     "title": "Phó từ thời gian \"正在\"",
     "file": "videos/hsk1/hsk1_48_g_phtthigian正在_9ax0q8.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_48_g_phtthigian正在_9ax0q8.jpg"
   },
   {
     "grammar_id": "g_giit对itng_yfrj1h",
@@ -438,7 +486,8 @@
     "title": "Giới từ \"对\" (Đối tượng)",
     "file": "videos/hsk1/hsk1_49_g_giit对itng_yfrj1h.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_49_g_giit对itng_yfrj1h.jpg"
   },
   {
     "grammar_id": "g_phttnsut再_cbxwwf",
@@ -447,7 +496,8 @@
     "title": "Phó từ tần suất \"再\"",
     "file": "videos/hsk1/hsk1_50_g_phttnsut再_cbxwwf.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_50_g_phttnsut再_cbxwwf.jpg"
   },
   {
     "grammar_id": "g_phtmc真_frrtai",
@@ -456,7 +506,8 @@
     "title": "Phó từ mức độ \"真\"",
     "file": "videos/hsk1/hsk1_51_g_phtmc真_frrtai.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_51_g_phtmc真_frrtai.jpg"
   },
   {
     "grammar_id": "g_cchnistht_27zdin",
@@ -465,7 +516,8 @@
     "title": "Cách nói số thứ tự",
     "file": "videos/hsk1/hsk1_52_g_cchnistht_27zdin.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_52_g_cchnistht_27zdin.jpg"
   },
   {
     "grammar_id": "g_hsk30_01",
@@ -474,7 +526,8 @@
     "title": "Động từ năng nguyện \"可以\" (Có thể, được phép)",
     "file": "videos/hsk1/hsk1_53_g_hsk30_01.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_53_g_hsk30_01.jpg"
   },
   {
     "grammar_id": "g_hsk30_02",
@@ -483,7 +536,8 @@
     "title": "Câu tồn hiện (Có/Ở tại một nơi)",
     "file": "videos/hsk1/hsk1_54_g_hsk30_02.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk1/hsk1_54_g_hsk30_02.jpg"
   },
   {
     "grammar_id": "g_cuhilachn还是_2oebmx",
@@ -492,7 +546,8 @@
     "title": "Câu hỏi lựa chọn \"还是\"",
     "file": "videos/hsk2/hsk2_01_g_cuhilachn还是_2oebmx.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_01_g_cuhilachn还是_2oebmx.jpg"
   },
   {
     "grammar_id": "g_phtchmc最_gjx9uj",
@@ -501,7 +556,8 @@
     "title": "Phó từ chỉ mức độ \"最\"",
     "file": "videos/hsk2/hsk2_02_g_phtchmc最_gjx9uj.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_02_g_phtchmc最_gjx9uj.jpg"
   },
   {
     "grammar_id": "g_phtthigian已经_994vzs",
@@ -510,7 +566,8 @@
     "title": "Phó từ thời gian \"已经\"",
     "file": "videos/hsk2/hsk2_03_g_phtthigian已经_994vzs.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_03_g_phtthigian已经_994vzs.jpg"
   },
   {
     "grammar_id": "g_phtphmvi一起_3ss9ku",
@@ -519,7 +576,8 @@
     "title": "Phó từ phạm vi \"一起\"",
     "file": "videos/hsk2/hsk2_04_g_phtphmvi一起_3ss9ku.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_04_g_phtphmvi一起_3ss9ku.jpg"
   },
   {
     "grammar_id": "g_giit从nichn_utsfy0",
@@ -528,7 +586,8 @@
     "title": "Giới từ \"从\" (Nơi chốn)",
     "file": "videos/hsk2/hsk2_05_g_giit从nichn_utsfy0.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_05_g_giit从nichn_utsfy0.jpg"
   },
   {
     "grammar_id": "g_giit离_31s0og",
@@ -537,7 +596,8 @@
     "title": "Giới từ \"离\"",
     "file": "videos/hsk2/hsk2_06_g_giit离_31s0og.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_06_g_giit离_31s0og.jpg"
   },
   {
     "grammar_id": "g_trtngthi过_kbh7t6",
@@ -546,7 +606,8 @@
     "title": "Trợ từ động thái \"过\"",
     "file": "videos/hsk2/hsk2_07_g_trtngthi过_kbh7t6.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_07_g_trtngthi过_kbh7t6.jpg"
   },
   {
     "grammar_id": "g_trtngthi着_kbd1m9",
@@ -555,7 +616,8 @@
     "title": "Trợ từ động thái \"着\"",
     "file": "videos/hsk2/hsk2_08_g_trtngthi着_kbd1m9.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_08_g_trtngthi着_kbd1m9.jpg"
   },
   {
     "grammar_id": "g_bngktqucbn_57ccby",
@@ -564,7 +626,8 @@
     "title": "Bổ ngữ kết quả (cơ bản)",
     "file": "videos/hsk2/hsk2_09_g_bngktqucbn_57ccby.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_09_g_bngktqucbn_57ccby.jpg"
   },
   {
     "grammar_id": "g_bngtrngthi得_u075j0",
@@ -573,7 +636,8 @@
     "title": "Bổ ngữ trạng thái \"得\"",
     "file": "videos/hsk2/hsk2_10_g_bngtrngthi得_u075j0.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_10_g_bngtrngthi得_u075j0.jpg"
   },
   {
     "grammar_id": "g_sosnhhn比_mod1vz",
@@ -582,7 +646,8 @@
     "title": "So sánh hơn \"比\"",
     "file": "videos/hsk2/hsk2_11_g_sosnhhn比_mod1vz.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_11_g_sosnhhn比_mod1vz.jpg"
   },
   {
     "grammar_id": "g_cuhi为什么_y0sc3e",
@@ -591,7 +656,8 @@
     "title": "Câu hỏi \"为什么\"",
     "file": "videos/hsk2/hsk2_12_g_cuhi为什么_y0sc3e.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_12_g_cuhi为什么_y0sc3e.jpg"
   },
   {
     "grammar_id": "g_lint因为所以_cwfvyt",
@@ -600,7 +666,8 @@
     "title": "Liên từ \"因为...所以...\"",
     "file": "videos/hsk2/hsk2_13_g_lint因为所以_cwfvyt.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_13_g_lint因为所以_cwfvyt.jpg"
   },
   {
     "grammar_id": "g_phttnsut经常_qxkepv",
@@ -609,7 +676,8 @@
     "title": "Phó từ tần suất \"经常\"",
     "file": "videos/hsk2/hsk2_14_g_phttnsut经常_qxkepv.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_14_g_phttnsut经常_qxkepv.jpg"
   },
   {
     "grammar_id": "g_phtngkh就_lds897",
@@ -618,7 +686,8 @@
     "title": "Phó từ ngữ khí \"就\"",
     "file": "videos/hsk2/hsk2_15_g_phtngkh就_lds897.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_15_g_phtngkh就_lds897.jpg"
   },
   {
     "grammar_id": "g_bngchslng_148cc7",
@@ -627,7 +696,8 @@
     "title": "Bổ ngữ chỉ số lượng",
     "file": "videos/hsk2/hsk2_16_g_bngchslng_148cc7.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_16_g_bngchslng_148cc7.jpg"
   },
   {
     "grammar_id": "g_bngthilng_pmg173",
@@ -636,7 +706,8 @@
     "title": "Bổ ngữ thời lượng",
     "file": "videos/hsk2/hsk2_17_g_bngthilng_pmg173.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_17_g_bngthilng_pmg173.jpg"
   },
   {
     "grammar_id": "g_cutrc快要了_hj9spq",
@@ -645,7 +716,8 @@
     "title": "Cấu trúc \"快要...了\"",
     "file": "videos/hsk2/hsk2_18_g_cutrc快要了_hj9spq.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_18_g_cutrc快要了_hj9spq.jpg"
   },
   {
     "grammar_id": "g_ngtlyhp_vyu4lv",
@@ -654,7 +726,8 @@
     "title": "Động từ ly hợp",
     "file": "videos/hsk2/hsk2_19_g_ngtlyhp_vyu4lv.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_19_g_ngtlyhp_vyu4lv.jpg"
   },
   {
     "grammar_id": "g_cunghivnv了没有_v6c7sy",
@@ -663,7 +736,8 @@
     "title": "Câu nghi vấn \"V + 了 + 没有？\"",
     "file": "videos/hsk2/hsk2_20_g_cunghivnv了没有_v6c7sy.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_20_g_cunghivnv了没有_v6c7sy.jpg"
   },
   {
     "grammar_id": "g_itchnh每_hlxxae",
@@ -672,7 +746,8 @@
     "title": "Đại từ chỉ định \"每\"",
     "file": "videos/hsk2/hsk2_21_g_itchnh每_hlxxae.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_21_g_itchnh每_hlxxae.jpg"
   },
   {
     "grammar_id": "g_bngxuhngn_fb2f3y",
@@ -681,7 +756,8 @@
     "title": "Bổ ngữ xu hướng đơn",
     "file": "videos/hsk2/hsk2_22_g_bngxuhngn_fb2f3y.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_22_g_bngxuhngn_fb2f3y.jpg"
   },
   {
     "grammar_id": "g_phtphnh别_pu44ou",
@@ -690,7 +766,8 @@
     "title": "Phó từ phủ định \"别\"",
     "file": "videos/hsk2/hsk2_23_g_phtphnh别_pu44ou.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_23_g_phtphnh别_pu44ou.jpg"
   },
   {
     "grammar_id": "g_cutrc从到_6k44b2",
@@ -699,7 +776,8 @@
     "title": "Cấu trúc \"从...到...\"",
     "file": "videos/hsk2/hsk2_24_g_cutrc从到_6k44b2.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_24_g_cutrc从到_6k44b2.jpg"
   },
   {
     "grammar_id": "g_pht就nhnmnh_hbqiff",
@@ -708,7 +786,8 @@
     "title": "Phó từ \"就\" (Nhấn mạnh)",
     "file": "videos/hsk2/hsk2_25_g_pht就nhnmnh_hbqiff.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_25_g_pht就nhnmnh_hbqiff.jpg"
   },
   {
     "grammar_id": "g_trtngkh吧xcnhn_5yqi5x",
@@ -717,7 +796,8 @@
     "title": "Trợ từ ngữ khí \"吧\" (Xác nhận)",
     "file": "videos/hsk2/hsk2_26_g_trtngkh吧xcnhn_5yqi5x.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_26_g_trtngkh吧xcnhn_5yqi5x.jpg"
   },
   {
     "grammar_id": "g_ngtlpliaa_3v2u1f",
@@ -726,7 +806,8 @@
     "title": "Động từ lặp lại (AA)",
     "file": "videos/hsk2/hsk2_27_g_ngtlpliaa_3v2u1f.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_27_g_ngtlpliaa_3v2u1f.jpg"
   },
   {
     "grammar_id": "g_tnhtlpliaabb_o6zso4",
@@ -735,7 +816,8 @@
     "title": "Tính từ lặp lại (AABB)",
     "file": "videos/hsk2/hsk2_28_g_tnhtlpliaabb_o6zso4.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_28_g_tnhtlpliaabb_o6zso4.jpg"
   },
   {
     "grammar_id": "g_cutrc有的有的_js9a6k",
@@ -744,7 +826,8 @@
     "title": "Cấu trúc \"有的...有的...\"",
     "file": "videos/hsk2/hsk2_29_g_cutrc有的有的_js9a6k.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_29_g_cutrc有的有的_js9a6k.jpg"
   },
   {
     "grammar_id": "g_giit给itng_s3lpfp",
@@ -753,7 +836,8 @@
     "title": "Giới từ \"给\" (Đối tượng)",
     "file": "videos/hsk2/hsk2_30_g_giit给itng_s3lpfp.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_30_g_giit给itng_s3lpfp.jpg"
   },
   {
     "grammar_id": "g_pht已经了trngthi_p24kha",
@@ -762,7 +846,8 @@
     "title": "Phó từ \"已经...了\" (Trạng thái)",
     "file": "videos/hsk2/hsk2_31_g_pht已经了trngthi_p24kha.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_31_g_pht已经了trngthi_p24kha.jpg"
   },
   {
     "grammar_id": "g_cutrcnhnmnh是的_gk9q6a",
@@ -771,7 +856,8 @@
     "title": "Cấu trúc nhấn mạnh \"是...的\"",
     "file": "videos/hsk2/hsk2_32_g_cutrcnhnmnh是的_gk9q6a.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_32_g_cutrcnhnmnh是的_gk9q6a.jpg"
   },
   {
     "grammar_id": "g_phtphnh一点儿也不_7noo61",
@@ -780,7 +866,8 @@
     "title": "Phó từ phủ định \"一点儿也不\"",
     "file": "videos/hsk2/hsk2_33_g_phtphnh一点儿也不_7noo61.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_33_g_phtphnh一点儿也不_7noo61.jpg"
   },
   {
     "grammar_id": "g_cutrc还没呢_fca5an",
@@ -789,7 +876,8 @@
     "title": "Cấu trúc \"还没...呢\"",
     "file": "videos/hsk2/hsk2_34_g_cutrc还没呢_fca5an.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_34_g_cutrc还没呢_fca5an.jpg"
   },
   {
     "grammar_id": "g_itnghivn多cmthn_ysizg7",
@@ -798,7 +886,8 @@
     "title": "Đại từ nghi vấn \"多\" (Cảm thán)",
     "file": "videos/hsk2/hsk2_35_g_itnghivn多cmthn_ysizg7.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_35_g_itnghivn多cmthn_ysizg7.jpg"
   },
   {
     "grammar_id": "g_cutrc一就_nqgyo1",
@@ -807,7 +896,8 @@
     "title": "Cấu trúc \"一...就...\"",
     "file": "videos/hsk2/hsk2_36_g_cutrc一就_nqgyo1.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_36_g_cutrc一就_nqgyo1.jpg"
   },
   {
     "grammar_id": "g_trtktcu地_ti7uux",
@@ -816,7 +906,8 @@
     "title": "Trợ từ kết cấu \"地\"",
     "file": "videos/hsk2/hsk2_37_g_trtktcu地_ti7uux.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_37_g_trtktcu地_ti7uux.jpg"
   },
   {
     "grammar_id": "g_bngktqu错_wfzwhf",
@@ -825,7 +916,8 @@
     "title": "Bổ ngữ kết quả \"错\"",
     "file": "videos/hsk2/hsk2_38_g_bngktqu错_wfzwhf.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_38_g_bngktqu错_wfzwhf.jpg"
   },
   {
     "grammar_id": "g_pht还是likhuyn_g3qlpj",
@@ -834,7 +926,8 @@
     "title": "Phó từ \"还是\" (Lời khuyên)",
     "file": "videos/hsk2/hsk2_39_g_pht还是likhuyn_g3qlpj.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_39_g_pht还是likhuyn_g3qlpj.jpg"
   },
   {
     "grammar_id": "g_cutrc虽然但是chitit_7gf1b5",
@@ -843,7 +936,8 @@
     "title": "Cấu trúc \"虽然...但是...\" (Chi tiết)",
     "file": "videos/hsk2/hsk2_40_g_cutrc虽然但是chitit_7gf1b5.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_40_g_cutrc虽然但是chitit_7gf1b5.jpg"
   },
   {
     "grammar_id": "g_cutrcsosnha比badjslng_f5m39e",
@@ -852,7 +946,8 @@
     "title": "Cấu trúc so sánh \"A 比 B + Adj + số lượng\"",
     "file": "videos/hsk2/hsk2_41_g_cutrcsosnha比badjslng_f5m39e.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_41_g_cutrcsosnha比badjslng_f5m39e.jpg"
   },
   {
     "grammar_id": "g_cutrca没有b那么这么adj_bypaw8",
@@ -861,7 +956,8 @@
     "title": "Cấu trúc \"A 没有 B 那么/这么 + Adj\"",
     "file": "videos/hsk2/hsk2_42_g_cutrca没有b那么这么adj_bypaw8.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_42_g_cutrca没有b那么这么adj_bypaw8.jpg"
   },
   {
     "grammar_id": "g_hsk30_03",
@@ -870,6 +966,7 @@
     "title": "Bổ ngữ xu hướng cơ bản",
     "file": "videos/hsk2/hsk2_43_g_hsk30_03.mp4",
     "facebook_date": null,
-    "tiktok_date": null
+    "tiktok_date": null,
+    "cover": "covers/hsk2/hsk2_43_g_hsk30_03.jpg"
   }
 ]
