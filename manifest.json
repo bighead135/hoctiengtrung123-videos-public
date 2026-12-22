@@ -2478,5 +2478,595 @@
     "facebook_date": null,
     "tiktok_date": null,
     "cover": "covers/hsk5/hsk5_52_g_hsk30_13.jpg"
+  },
+  {
+    "grammar_id": "g_pht特意_gu2mtq",
+    "level": "hsk6",
+    "order": 1,
+    "title": "Phó từ \"特意\"",
+    "file": "videos/hsk6/hsk6_01_g_pht特意_gu2mtq.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_01_g_pht特意_gu2mtq.jpg"
+  },
+  {
+    "grammar_id": "g_lint与其不如_9068s7",
+    "level": "hsk6",
+    "order": 2,
+    "title": "Liên từ \"与其...不如...\"",
+    "file": "videos/hsk6/hsk6_02_g_lint与其不如_9068s7.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_02_g_lint与其不如_9068s7.jpg"
+  },
+  {
+    "grammar_id": "g_pht明明_gsa05g",
+    "level": "hsk6",
+    "order": 3,
+    "title": "Phó từ \"明明\"",
+    "file": "videos/hsk6/hsk6_03_g_pht明明_gsa05g.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_03_g_pht明明_gsa05g.jpg"
+  },
+  {
+    "grammar_id": "g_活跃_jcvc",
+    "level": "hsk6",
+    "order": 4,
+    "title": "Tính từ \"活跃\" (Sôi nổi, năng nổ)",
+    "file": "videos/hsk6/hsk6_04_g_活跃_jcvc.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_04_g_活跃_jcvc.jpg"
+  },
+  {
+    "grammar_id": "g_顶_u46",
+    "level": "hsk6",
+    "order": 5,
+    "title": "Động từ \"顶\" (Đội, chống chọi)",
+    "file": "videos/hsk6/hsk6_05_g_顶_u46.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_05_g_顶_u46.jpg"
+  },
+  {
+    "grammar_id": "g_未必_i2mz",
+    "level": "hsk6",
+    "order": 6,
+    "title": "Phó từ \"未必\" (Chưa hẳn)",
+    "file": "videos/hsk6/hsk6_06_g_未必_i2mz.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_06_g_未必_i2mz.jpg"
+  },
+  {
+    "grammar_id": "g_核心_i93f",
+    "level": "hsk6",
+    "order": 7,
+    "title": "Danh từ \"核心\" (Cốt lõi)",
+    "file": "videos/hsk6/hsk6_07_g_核心_i93f.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_07_g_核心_i93f.jpg"
+  },
+  {
+    "grammar_id": "g_adj化_11l5aq",
+    "level": "hsk6",
+    "order": 8,
+    "title": "Hậu tố \"化\" (...hóa)",
+    "file": "videos/hsk6/hsk6_08_g_adj化_11l5aq.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_08_g_adj化_11l5aq.jpg"
+  },
+  {
+    "grammar_id": "g_偷偷_e4m8",
+    "level": "hsk6",
+    "order": 9,
+    "title": "Phó từ \"偷偷\" (Lén lút)",
+    "file": "videos/hsk6/hsk6_09_g_偷偷_e4m8.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_09_g_偷偷_e4m8.jpg"
+  },
+  {
+    "grammar_id": "g_一再_dpql",
+    "level": "hsk6",
+    "order": 10,
+    "title": "Phó từ \"一再\" (Nhiều lần, hết lần này đến lần khác)",
+    "file": "videos/hsk6/hsk6_10_g_一再_dpql.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_10_g_一再_dpql.jpg"
+  },
+  {
+    "grammar_id": "g_凡是_ehke",
+    "level": "hsk6",
+    "order": 11,
+    "title": "Phó từ \"凡是\" (Phàm là)",
+    "file": "videos/hsk6/hsk6_11_g_凡是_ehke.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_11_g_凡是_ehke.jpg"
+  },
+  {
+    "grammar_id": "g_一向_dq8h",
+    "level": "hsk6",
+    "order": 12,
+    "title": "Phó từ \"一向\" (Vốn, từ trước đến nay)",
+    "file": "videos/hsk6/hsk6_12_g_一向_dq8h.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_12_g_一向_dq8h.jpg"
+  },
+  {
+    "grammar_id": "g_干脆_grtg",
+    "level": "hsk6",
+    "order": 13,
+    "title": "Phó từ \"干脆\" (Dứt khoát)",
+    "file": "videos/hsk6/hsk6_13_g_干脆_grtg.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_13_g_干脆_grtg.jpg"
+  },
+  {
+    "grammar_id": "g_宁可也_vn5jjj",
+    "level": "hsk6",
+    "order": 14,
+    "title": "Cấu trúc \"宁可……也不……\" (Thà... chứ không)",
+    "file": "videos/hsk6/hsk6_14_g_宁可也_vn5jjj.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_14_g_宁可也_vn5jjj.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n04",
+    "level": "hsk6",
+    "order": 15,
+    "title": "Liên từ \"何况\" (Huống hồ, huống chi)",
+    "file": "videos/hsk6/hsk6_15_g_hsk5_n04.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_15_g_hsk5_n04.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n07",
+    "level": "hsk6",
+    "order": 16,
+    "title": "Giới từ \"趁\" (Nhân lúc, tranh thủ)",
+    "file": "videos/hsk6/hsk6_16_g_hsk5_n07.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_16_g_hsk5_n07.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n12",
+    "level": "hsk6",
+    "order": 17,
+    "title": "Phó từ \"不禁\" (Không kìm được)",
+    "file": "videos/hsk6/hsk6_17_g_hsk5_n12.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_17_g_hsk5_n12.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n20",
+    "level": "hsk6",
+    "order": 18,
+    "title": "Phó từ \"总算\" (Cuối cùng cũng)",
+    "file": "videos/hsk6/hsk6_18_g_hsk5_n20.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_18_g_hsk5_n20.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n23",
+    "level": "hsk6",
+    "order": 19,
+    "title": "Phó từ \"再三\" (Nhiều lần, năm lần bảy lượt)",
+    "file": "videos/hsk6/hsk6_19_g_hsk5_n23.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_19_g_hsk5_n23.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n31",
+    "level": "hsk6",
+    "order": 20,
+    "title": "Liên từ \"以免\" (Để tránh, kẻo — văn viết)",
+    "file": "videos/hsk6/hsk6_20_g_hsk5_n31.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_20_g_hsk5_n31.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_001",
+    "level": "hsk6",
+    "order": 21,
+    "title": "Cấu trúc \"之\" (Thay 的 — văn viết)",
+    "file": "videos/hsk6/hsk6_21_g_hsk6_001.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_21_g_hsk6_001.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_002",
+    "level": "hsk6",
+    "order": 22,
+    "title": "Đại từ \"其\" (Của người ấy, của nó — văn viết)",
+    "file": "videos/hsk6/hsk6_22_g_hsk6_002.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_22_g_hsk6_002.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_003",
+    "level": "hsk6",
+    "order": 23,
+    "title": "Hậu tố \"者\" (Người...)",
+    "file": "videos/hsk6/hsk6_23_g_hsk6_003.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_23_g_hsk6_003.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_004",
+    "level": "hsk6",
+    "order": 24,
+    "title": "Cấu trúc \"以……为……\" (Lấy... làm...)",
+    "file": "videos/hsk6/hsk6_24_g_hsk6_004.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_24_g_hsk6_004.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_005",
+    "level": "hsk6",
+    "order": 25,
+    "title": "Cấu trúc \"对……而言\" (Xét về mặt...)",
+    "file": "videos/hsk6/hsk6_25_g_hsk6_005.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_25_g_hsk6_005.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_006",
+    "level": "hsk6",
+    "order": 26,
+    "title": "Cấu trúc \"之所以……是因为……\" (Sở dĩ... là vì)",
+    "file": "videos/hsk6/hsk6_26_g_hsk6_006.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_26_g_hsk6_006.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_007",
+    "level": "hsk6",
+    "order": 27,
+    "title": "Cấu trúc bị động \"为……所……\" (Được... — văn viết)",
+    "file": "videos/hsk6/hsk6_27_g_hsk6_007.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_27_g_hsk6_007.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_008",
+    "level": "hsk6",
+    "order": 28,
+    "title": "Cấu trúc \"……之余\" (Ngoài... ra, lúc rảnh)",
+    "file": "videos/hsk6/hsk6_28_g_hsk6_008.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_28_g_hsk6_008.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_010",
+    "level": "hsk6",
+    "order": 29,
+    "title": "Cấu trúc \"在……之下\" (Dưới..., trong hoàn cảnh...)",
+    "file": "videos/hsk6/hsk6_29_g_hsk6_010.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_29_g_hsk6_010.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_011",
+    "level": "hsk6",
+    "order": 30,
+    "title": "Cấu trúc danh hóa \"所……的\" (Điều mà...)",
+    "file": "videos/hsk6/hsk6_30_g_hsk6_011.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_30_g_hsk6_011.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_014",
+    "level": "hsk6",
+    "order": 31,
+    "title": "Động từ \"诸如\" (Chẳng hạn như)",
+    "file": "videos/hsk6/hsk6_31_g_hsk6_014.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_31_g_hsk6_014.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_015",
+    "level": "hsk6",
+    "order": 32,
+    "title": "Động từ \"不外乎\" (Chẳng qua chỉ là)",
+    "file": "videos/hsk6/hsk6_32_g_hsk6_015.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_32_g_hsk6_015.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_018",
+    "level": "hsk6",
+    "order": 33,
+    "title": "Giới từ \"出于\" (Xuất phát từ)",
+    "file": "videos/hsk6/hsk6_33_g_hsk6_018.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_33_g_hsk6_018.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_024",
+    "level": "hsk6",
+    "order": 34,
+    "title": "Cấu trúc \"以……为主\" (Chủ yếu là)",
+    "file": "videos/hsk6/hsk6_34_g_hsk6_024.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_34_g_hsk6_024.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_026",
+    "level": "hsk6",
+    "order": 35,
+    "title": "Cấu trúc \"尚且……何况……\" (Còn... huống hồ)",
+    "file": "videos/hsk6/hsk6_35_g_hsk6_026.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_35_g_hsk6_026.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_027",
+    "level": "hsk6",
+    "order": 36,
+    "title": "Cấu trúc \"固然……但/却……\" (Đúng là... nhưng)",
+    "file": "videos/hsk6/hsk6_36_g_hsk6_027.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_36_g_hsk6_027.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_028",
+    "level": "hsk6",
+    "order": 37,
+    "title": "Cấu trúc \"要不是……就……\" (Nếu không nhờ/vì)",
+    "file": "videos/hsk6/hsk6_37_g_hsk6_028.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_37_g_hsk6_028.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_029",
+    "level": "hsk6",
+    "order": 38,
+    "title": "Cấu trúc \"任凭……也……\" (Mặc cho... cũng)",
+    "file": "videos/hsk6/hsk6_38_g_hsk6_029.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_38_g_hsk6_029.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_030",
+    "level": "hsk6",
+    "order": 39,
+    "title": "Liên từ \"纵然\" (Dù cho — văn viết)",
+    "file": "videos/hsk6/hsk6_39_g_hsk6_030.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_39_g_hsk6_030.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_031",
+    "level": "hsk6",
+    "order": 40,
+    "title": "Liên từ \"即便\" (Dù cho)",
+    "file": "videos/hsk6/hsk6_40_g_hsk6_031.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_40_g_hsk6_031.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_033",
+    "level": "hsk6",
+    "order": 41,
+    "title": "Liên từ \"倘若\" (Nếu như — văn viết)",
+    "file": "videos/hsk6/hsk6_41_g_hsk6_033.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_41_g_hsk6_033.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_034",
+    "level": "hsk6",
+    "order": 42,
+    "title": "Liên từ \"况且\" (Hơn nữa, vả lại)",
+    "file": "videos/hsk6/hsk6_42_g_hsk6_034.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_42_g_hsk6_034.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_039",
+    "level": "hsk6",
+    "order": 43,
+    "title": "Cấu trúc \"换句话说\" (Nói cách khác)",
+    "file": "videos/hsk6/hsk6_43_g_hsk6_039.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_43_g_hsk6_039.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_040",
+    "level": "hsk6",
+    "order": 44,
+    "title": "Liên từ \"进而\" (Từ đó tiến thêm một bước)",
+    "file": "videos/hsk6/hsk6_44_g_hsk6_040.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_44_g_hsk6_040.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_044",
+    "level": "hsk6",
+    "order": 45,
+    "title": "Động từ \"难免\" (Khó tránh khỏi)",
+    "file": "videos/hsk6/hsk6_45_g_hsk6_044.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_45_g_hsk6_044.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_048",
+    "level": "hsk6",
+    "order": 46,
+    "title": "Phó từ \"绝不\" (Tuyệt đối không)",
+    "file": "videos/hsk6/hsk6_46_g_hsk6_048.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_46_g_hsk6_048.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_049",
+    "level": "hsk6",
+    "order": 47,
+    "title": "Phó từ \"何尝\" (Há chẳng — tu từ)",
+    "file": "videos/hsk6/hsk6_47_g_hsk6_049.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_47_g_hsk6_049.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_054",
+    "level": "hsk6",
+    "order": 48,
+    "title": "Cấu trúc \"动不动就\" (Hễ một tí là)",
+    "file": "videos/hsk6/hsk6_48_g_hsk6_054.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_48_g_hsk6_054.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_058",
+    "level": "hsk6",
+    "order": 49,
+    "title": "Phó từ \"想必\" (Chắc hẳn là)",
+    "file": "videos/hsk6/hsk6_49_g_hsk6_058.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_49_g_hsk6_058.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_061",
+    "level": "hsk6",
+    "order": 50,
+    "title": "Cấu trúc \"时而……时而……\" (Lúc... lúc...)",
+    "file": "videos/hsk6/hsk6_50_g_hsk6_061.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_50_g_hsk6_061.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_064",
+    "level": "hsk6",
+    "order": 51,
+    "title": "Thành ngữ \"众所周知\" (Ai cũng biết)",
+    "file": "videos/hsk6/hsk6_51_g_hsk6_064.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_51_g_hsk6_064.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_065",
+    "level": "hsk6",
+    "order": 52,
+    "title": "Thành ngữ \"毫无疑问\" (Không nghi ngờ gì)",
+    "file": "videos/hsk6/hsk6_52_g_hsk6_065.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_52_g_hsk6_065.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_070",
+    "level": "hsk6",
+    "order": 53,
+    "title": "Thành ngữ \"不在话下\" (Không thành vấn đề)",
+    "file": "videos/hsk6/hsk6_53_g_hsk6_070.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_53_g_hsk6_070.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_071",
+    "level": "hsk6",
+    "order": 54,
+    "title": "Phó từ \"随之\" (Theo đó)",
+    "file": "videos/hsk6/hsk6_54_g_hsk6_071.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_54_g_hsk6_071.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_073",
+    "level": "hsk6",
+    "order": 55,
+    "title": "Phó từ \"顿时\" (Lập tức, nhất thời)",
+    "file": "videos/hsk6/hsk6_55_g_hsk6_073.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_55_g_hsk6_073.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_074",
+    "level": "hsk6",
+    "order": 56,
+    "title": "Cấu trúc \"与……无关\" (Không liên quan đến)",
+    "file": "videos/hsk6/hsk6_56_g_hsk6_074.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_56_g_hsk6_074.jpg"
+  },
+  {
+    "grammar_id": "g_hsk30_14",
+    "level": "hsk6",
+    "order": 57,
+    "title": "Cấu trúc \"除非……才/否则……\" (Trừ khi... mới)",
+    "file": "videos/hsk6/hsk6_57_g_hsk30_14.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_57_g_hsk30_14.jpg"
+  },
+  {
+    "grammar_id": "g_hsk30_15",
+    "level": "hsk6",
+    "order": 58,
+    "title": "Cấu trúc \"就算……，也……\" (Cho dù... cũng)",
+    "file": "videos/hsk6/hsk6_58_g_hsk30_15.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_58_g_hsk30_15.jpg"
+  },
+  {
+    "grammar_id": "g_hsk30_16",
+    "level": "hsk6",
+    "order": 59,
+    "title": "Cấu trúc \"要么……，要么……\" (Hoặc... hoặc — phải chọn một)",
+    "file": "videos/hsk6/hsk6_59_g_hsk30_16.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk6/hsk6_59_g_hsk30_16.jpg"
   }
 ]
