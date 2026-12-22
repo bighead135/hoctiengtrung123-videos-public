@@ -1378,5 +1378,585 @@
     "facebook_date": null,
     "tiktok_date": null,
     "cover": "covers/hsk3/hsk3_41_g_hsk30_05.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc要是就_jzw03f",
+    "level": "hsk4",
+    "order": 1,
+    "title": "Cấu trúc \"要是...就...\"",
+    "file": "videos/hsk4/hsk4_01_g_cutrc要是就_jzw03f.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_01_g_cutrc要是就_jzw03f.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc不仅还也_s4ftfo",
+    "level": "hsk4",
+    "order": 2,
+    "title": "Cấu trúc \"不仅...还/也...\"",
+    "file": "videos/hsk4/hsk4_02_g_cutrc不仅还也_s4ftfo.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_02_g_cutrc不仅还也_s4ftfo.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc不是而是_ozx7yl",
+    "level": "hsk4",
+    "order": 3,
+    "title": "Cấu trúc \"不是...而是...\"",
+    "file": "videos/hsk4/hsk4_03_g_cutrc不是而是_ozx7yl.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_03_g_cutrc不是而是_ozx7yl.jpg"
+  },
+  {
+    "grammar_id": "g_pht并nhnmnhphnh_boatc3",
+    "level": "hsk4",
+    "order": 4,
+    "title": "Phó từ \"并\" (Nhấn mạnh phủ định)",
+    "file": "videos/hsk4/hsk4_04_g_pht并nhnmnhphnh_boatc3.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_04_g_pht并nhnmnhphnh_boatc3.jpg"
+  },
+  {
+    "grammar_id": "g_pht互相_gox1r2",
+    "level": "hsk4",
+    "order": 5,
+    "title": "Phó từ \"互相\"",
+    "file": "videos/hsk4/hsk4_05_g_pht互相_gox1r2.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_05_g_pht互相_gox1r2.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc受不了_mlzmi0",
+    "level": "hsk4",
+    "order": 6,
+    "title": "Cấu trúc \"受不了\"",
+    "file": "videos/hsk4/hsk4_06_g_cutrc受不了_mlzmi0.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_06_g_cutrc受不了_mlzmi0.jpg"
+  },
+  {
+    "grammar_id": "g_pht差点儿_m5vnxo",
+    "level": "hsk4",
+    "order": 7,
+    "title": "Phó từ \"差点儿\"",
+    "file": "videos/hsk4/hsk4_07_g_pht差点儿_m5vnxo.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_07_g_pht差点儿_m5vnxo.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc为而_74jl62",
+    "level": "hsk4",
+    "order": 8,
+    "title": "Cấu trúc \"为...而...\"",
+    "file": "videos/hsk4/hsk4_08_g_cutrc为而_74jl62.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_08_g_cutrc为而_74jl62.jpg"
+  },
+  {
+    "grammar_id": "g_pht只好_gpk7m9",
+    "level": "hsk4",
+    "order": 9,
+    "title": "Phó từ \"只好\"",
+    "file": "videos/hsk4/hsk4_09_g_pht只好_gpk7m9.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_09_g_pht只好_gpk7m9.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc无论都_6hj06l",
+    "level": "hsk4",
+    "order": 10,
+    "title": "Cấu trúc \"无论...都...\"",
+    "file": "videos/hsk4/hsk4_10_g_cutrc无论都_6hj06l.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_10_g_cutrc无论都_6hj06l.jpg"
+  },
+  {
+    "grammar_id": "g_pht原来vl_wo09fb",
+    "level": "hsk4",
+    "order": 11,
+    "title": "Phó từ \"原来\" (Vỡ lẽ)",
+    "file": "videos/hsk4/hsk4_11_g_pht原来vl_wo09fb.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_11_g_pht原来vl_wo09fb.jpg"
+  },
+  {
+    "grammar_id": "g_pht按时_gru2dz",
+    "level": "hsk4",
+    "order": 12,
+    "title": "Phó từ \"按时\"",
+    "file": "videos/hsk4/hsk4_12_g_pht按时_gru2dz.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_12_g_pht按时_gru2dz.jpg"
+  },
+  {
+    "grammar_id": "g_lint从来_5tgi4z",
+    "level": "hsk4",
+    "order": 13,
+    "title": "Liên từ \"从来\"",
+    "file": "videos/hsk4/hsk4_13_g_lint从来_5tgi4z.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_13_g_lint从来_5tgi4z.jpg"
+  },
+  {
+    "grammar_id": "g_pht即使也_433fgx",
+    "level": "hsk4",
+    "order": 14,
+    "title": "Phó từ \"即使...也...\"",
+    "file": "videos/hsk4/hsk4_14_g_pht即使也_433fgx.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_14_g_pht即使也_433fgx.jpg"
+  },
+  {
+    "grammar_id": "g_lint由于_5yyovh",
+    "level": "hsk4",
+    "order": 15,
+    "title": "Liên từ \"由于\"",
+    "file": "videos/hsk4/hsk4_15_g_lint由于_5yyovh.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_15_g_lint由于_5yyovh.jpg"
+  },
+  {
+    "grammar_id": "g_pht甚至nhnmnh_12466p",
+    "level": "hsk4",
+    "order": 16,
+    "title": "Phó từ \"甚至\" (Nhấn mạnh)",
+    "file": "videos/hsk4/hsk4_16_g_pht甚至nhnmnh_12466p.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_16_g_pht甚至nhnmnh_12466p.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc非不可_a8yknu",
+    "level": "hsk4",
+    "order": 17,
+    "title": "Cấu trúc \"非...不可\"",
+    "file": "videos/hsk4/hsk4_17_g_cutrc非不可_a8yknu.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_17_g_cutrc非不可_a8yknu.jpg"
+  },
+  {
+    "grammar_id": "g_lint否则_5u5247",
+    "level": "hsk4",
+    "order": 18,
+    "title": "Liên từ \"否则\"",
+    "file": "videos/hsk4/hsk4_18_g_lint否则_5u5247.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_18_g_lint否则_5u5247.jpg"
+  },
+  {
+    "grammar_id": "g_giit对于_ne0yh0",
+    "level": "hsk4",
+    "order": 19,
+    "title": "Giới từ \"对于\"",
+    "file": "videos/hsk4/hsk4_19_g_giit对于_ne0yh0.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_19_g_giit对于_ne0yh0.jpg"
+  },
+  {
+    "grammar_id": "g_lint不管都也_ics8tb",
+    "level": "hsk4",
+    "order": 20,
+    "title": "Liên từ \"不管...都/也...\"",
+    "file": "videos/hsk4/hsk4_20_g_lint不管都也_ics8tb.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_20_g_lint不管都也_ics8tb.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc连也都_eb2arf",
+    "level": "hsk4",
+    "order": 21,
+    "title": "Cấu trúc \"连...也/都...\"",
+    "file": "videos/hsk4/hsk4_21_g_cutrc连也都_eb2arf.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_21_g_cutrc连也都_eb2arf.jpg"
+  },
+  {
+    "grammar_id": "g_pht顺便nhntin_canqau",
+    "level": "hsk4",
+    "order": 22,
+    "title": "Phó từ \"顺便\" (Nhân tiện)",
+    "file": "videos/hsk4/hsk4_22_g_pht顺便nhntin_canqau.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_22_g_pht顺便nhntin_canqau.jpg"
+  },
+  {
+    "grammar_id": "g_pht却chuynngotnh_d1etyn",
+    "level": "hsk4",
+    "order": 23,
+    "title": "Phó từ \"却\" (Chuyển ngoặt nhẹ)",
+    "file": "videos/hsk4/hsk4_23_g_pht却chuynngotnh_d1etyn.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_23_g_pht却chuynngotnh_d1etyn.jpg"
+  },
+  {
+    "grammar_id": "g_giit按照_nf84ij",
+    "level": "hsk4",
+    "order": 24,
+    "title": "Giới từ \"按照\"",
+    "file": "videos/hsk4/hsk4_24_g_giit按照_nf84ij.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_24_g_giit按照_nf84ij.jpg"
+  },
+  {
+    "grammar_id": "g_pht恐怕lolng_gjzj9z",
+    "level": "hsk4",
+    "order": 25,
+    "title": "Phó từ \"恐怕\" (Lo lắng)",
+    "file": "videos/hsk4/hsk4_25_g_pht恐怕lolng_gjzj9z.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_25_g_pht恐怕lolng_gjzj9z.jpg"
+  },
+  {
+    "grammar_id": "g_pht至少mctithiu_37a5",
+    "level": "hsk4",
+    "order": 26,
+    "title": "Phó từ \"至少\" (Mức tối thiểu)",
+    "file": "videos/hsk4/hsk4_26_g_pht至少mctithiu_37a5.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_26_g_pht至少mctithiu_37a5.jpg"
+  },
+  {
+    "grammar_id": "g_giit通过_nlyxcc",
+    "level": "hsk4",
+    "order": 27,
+    "title": "Giới từ \"通过\"",
+    "file": "videos/hsk4/hsk4_27_g_giit通过_nlyxcc.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_27_g_giit通过_nlyxcc.jpg"
+  },
+  {
+    "grammar_id": "g_lint于是_5tez9l",
+    "level": "hsk4",
+    "order": 28,
+    "title": "Liên từ \"于是\"",
+    "file": "videos/hsk4/hsk4_28_g_lint于是_5tez9l.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_28_g_lint于是_5tez9l.jpg"
+  },
+  {
+    "grammar_id": "g_pht竟然nhnmnh_btkidp",
+    "level": "hsk4",
+    "order": 29,
+    "title": "Phó từ \"竟然\" (Nhấn mạnh)",
+    "file": "videos/hsk4/hsk4_29_g_pht竟然nhnmnh_btkidp.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_29_g_pht竟然nhnmnh_btkidp.jpg"
+  },
+  {
+    "grammar_id": "g_pht正好_gszzd6",
+    "level": "hsk4",
+    "order": 30,
+    "title": "Phó từ \"正好\"",
+    "file": "videos/hsk4/hsk4_30_g_pht正好_gszzd6.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_30_g_pht正好_gszzd6.jpg"
+  },
+  {
+    "grammar_id": "g_赶紧_oqy9",
+    "level": "hsk4",
+    "order": 31,
+    "title": "Phó từ \"赶紧\" (Khẩn trương, mau chóng)",
+    "file": "videos/hsk4/hsk4_31_g_赶紧_oqy9.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_31_g_赶紧_oqy9.jpg"
+  },
+  {
+    "grammar_id": "g_pht重新litu_hmdnhe",
+    "level": "hsk4",
+    "order": 32,
+    "title": "Phó từ \"重新\" (Lại từ đầu)",
+    "file": "videos/hsk4/hsk4_32_g_pht重新litu_hmdnhe.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_32_g_pht重新litu_hmdnhe.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc管叫_aymc4c",
+    "level": "hsk4",
+    "order": 33,
+    "title": "Cấu trúc \"管...叫...\"",
+    "file": "videos/hsk4/hsk4_33_g_cutrc管叫_aymc4c.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_33_g_cutrc管叫_aymc4c.jpg"
+  },
+  {
+    "grammar_id": "g_pht往往quylut_v4depu",
+    "level": "hsk4",
+    "order": 34,
+    "title": "Phó từ \"往往\" (Quy luật)",
+    "file": "videos/hsk4/hsk4_34_g_pht往往quylut_v4depu.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_34_g_pht往往quylut_v4depu.jpg"
+  },
+  {
+    "grammar_id": "g_pht估计ctnh_e7nxf6",
+    "level": "hsk4",
+    "order": 35,
+    "title": "Phó từ \"估计\" (Ước tính)",
+    "file": "videos/hsk4/hsk4_35_g_pht估计ctnh_e7nxf6.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_35_g_pht估计ctnh_e7nxf6.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc来得及来不及_kfeca9",
+    "level": "hsk4",
+    "order": 36,
+    "title": "Cấu trúc \"来得及 / 来不及\"",
+    "file": "videos/hsk4/hsk4_36_g_cutrc来得及来不及_kfeca9.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_36_g_cutrc来得及来不及_kfeca9.jpg"
+  },
+  {
+    "grammar_id": "g_pht偶尔thnhthong_y1tyxj",
+    "level": "hsk4",
+    "order": 37,
+    "title": "Phó từ \"偶尔\" (Thỉnh thoảng)",
+    "file": "videos/hsk4/hsk4_37_g_pht偶尔thnhthong_y1tyxj.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_37_g_pht偶尔thnhthong_y1tyxj.jpg"
+  },
+  {
+    "grammar_id": "g_cutrc对感兴趣_qh1jxd",
+    "level": "hsk4",
+    "order": 38,
+    "title": "Cấu trúc \"对...感兴趣\"",
+    "file": "videos/hsk4/hsk4_38_g_cutrc对感兴趣_qh1jxd.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_38_g_cutrc对感兴趣_qh1jxd.jpg"
+  },
+  {
+    "grammar_id": "g_pht千万tuyti_iprf31",
+    "level": "hsk4",
+    "order": 39,
+    "title": "Phó từ \"千万\" (Tuyệt đối)",
+    "file": "videos/hsk4/hsk4_39_g_pht千万tuyti_iprf31.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_39_g_pht千万tuyti_iprf31.jpg"
+  },
+  {
+    "grammar_id": "g_giit随着cngvi_3k79vq",
+    "level": "hsk4",
+    "order": 40,
+    "title": "Giới từ \"随着\" (Cùng với)",
+    "file": "videos/hsk4/hsk4_40_g_giit随着cngvi_3k79vq.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_40_g_giit随着cngvi_3k79vq.jpg"
+  },
+  {
+    "grammar_id": "g_pht到底nhnmnhktqu_ddp66y",
+    "level": "hsk4",
+    "order": 41,
+    "title": "Phó từ \"到底\" (Nhấn mạnh kết quả)",
+    "file": "videos/hsk4/hsk4_41_g_pht到底nhnmnhktqu_ddp66y.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_41_g_pht到底nhnmnhktqu_ddp66y.jpg"
+  },
+  {
+    "grammar_id": "g_pht难道phnvn_huoucw",
+    "level": "hsk4",
+    "order": 42,
+    "title": "Phó từ \"难道\" (Phản vấn)",
+    "file": "videos/hsk4/hsk4_42_g_pht难道phnvn_huoucw.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_42_g_pht难道phnvn_huoucw.jpg"
+  },
+  {
+    "grammar_id": "g_lint因此vnvit_9uuo4s",
+    "level": "hsk4",
+    "order": 43,
+    "title": "Liên từ \"因此\" (Văn viết)",
+    "file": "videos/hsk4/hsk4_43_g_lint因此vnvit_9uuo4s.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_43_g_lint因此vnvit_9uuo4s.jpg"
+  },
+  {
+    "grammar_id": "g_pht稍微mcnh_hapapu",
+    "level": "hsk4",
+    "order": 44,
+    "title": "Phó từ \"稍微\" (Mức độ nhẹ)",
+    "file": "videos/hsk4/hsk4_44_g_pht稍微mcnh_hapapu.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_44_g_pht稍微mcnh_hapapu.jpg"
+  },
+  {
+    "grammar_id": "g_剩_ga1",
+    "level": "hsk4",
+    "order": 45,
+    "title": "Động từ \"剩\" (Còn lại)",
+    "file": "videos/hsk4/hsk4_45_g_剩_ga1.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_45_g_剩_ga1.jpg"
+  },
+  {
+    "grammar_id": "g_普通_i7os",
+    "level": "hsk4",
+    "order": 46,
+    "title": "Tính từ \"普通\" (Bình thường)",
+    "file": "videos/hsk4/hsk4_46_g_普通_i7os.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_46_g_普通_i7os.jpg"
+  },
+  {
+    "grammar_id": "g_到底_ehyd",
+    "level": "hsk4",
+    "order": 47,
+    "title": "Phó từ \"到底\" (Rốt cuộc)",
+    "file": "videos/hsk4/hsk4_47_g_到底_ehyd.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_47_g_到底_ehyd.jpg"
+  },
+  {
+    "grammar_id": "g_作为_dxem",
+    "level": "hsk4",
+    "order": 48,
+    "title": "Giới từ \"作为\" (Với tư cách)",
+    "file": "videos/hsk4/hsk4_48_g_作为_dxem.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_48_g_作为_dxem.jpg"
+  },
+  {
+    "grammar_id": "g_究竟_li5l",
+    "level": "hsk4",
+    "order": 49,
+    "title": "Phó từ \"究竟\" (Rốt cuộc — truy vấn)",
+    "file": "videos/hsk4/hsk4_49_g_究竟_li5l.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_49_g_究竟_li5l.jpg"
+  },
+  {
+    "grammar_id": "g_闻_tmj",
+    "level": "hsk4",
+    "order": 50,
+    "title": "Động từ \"闻\" (Ngửi)",
+    "file": "videos/hsk4/hsk4_50_g_闻_tmj.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_50_g_闻_tmj.jpg"
+  },
+  {
+    "grammar_id": "g_既然_hy8k",
+    "level": "hsk4",
+    "order": 51,
+    "title": "Liên từ \"既然\" (Đã... thì)",
+    "file": "videos/hsk4/hsk4_51_g_既然_hy8k.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_51_g_既然_hy8k.jpg"
+  },
+  {
+    "grammar_id": "g_尽管_gd8k",
+    "level": "hsk4",
+    "order": 52,
+    "title": "Liên từ \"尽管\" (Mặc dù)",
+    "file": "videos/hsk4/hsk4_52_g_尽管_gd8k.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_52_g_尽管_gd8k.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n13",
+    "level": "hsk4",
+    "order": 53,
+    "title": "Phó từ \"不得不\" (Buộc phải, đành phải)",
+    "file": "videos/hsk4/hsk4_53_g_hsk5_n13.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_53_g_hsk5_n13.jpg"
+  },
+  {
+    "grammar_id": "g_hsk5_n29",
+    "level": "hsk4",
+    "order": 54,
+    "title": "Động từ \"值得\" (Đáng, xứng đáng)",
+    "file": "videos/hsk4/hsk4_54_g_hsk5_n29.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_54_g_hsk5_n29.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_060",
+    "level": "hsk4",
+    "order": 55,
+    "title": "Cấu trúc \"再说\" (Để sau tính)",
+    "file": "videos/hsk4/hsk4_55_g_hsk6_060.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_55_g_hsk6_060.jpg"
+  },
+  {
+    "grammar_id": "g_hsk6_075",
+    "level": "hsk4",
+    "order": 56,
+    "title": "Cấu trúc \"跟/与……相比\" (So với)",
+    "file": "videos/hsk4/hsk4_56_g_hsk6_075.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_56_g_hsk6_075.jpg"
+  },
+  {
+    "grammar_id": "g_hsk30_06",
+    "level": "hsk4",
+    "order": 57,
+    "title": "Cấu trúc so sánh \"A 不如 B\" (A không bằng B)",
+    "file": "videos/hsk4/hsk4_57_g_hsk30_06.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_57_g_hsk30_06.jpg"
+  },
+  {
+    "grammar_id": "g_hsk30_07",
+    "level": "hsk4",
+    "order": 58,
+    "title": "Câu bị động với \"叫/让\"",
+    "file": "videos/hsk4/hsk4_58_g_hsk30_07.mp4",
+    "facebook_date": null,
+    "tiktok_date": null,
+    "cover": "covers/hsk4/hsk4_58_g_hsk30_07.jpg"
   }
 ]
